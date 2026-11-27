@@ -723,7 +723,7 @@ function start(){
   <div class="startgrid"><div class="me" id="me"></div>
   <div><div class="pick">Wähle deinen Agenten!</div>
   <div class="pets">${ANIMALS.map(a=>`<button class="pet${a.k===pet?' sel':''}" data-k="${a.k}" aria-label="${a.name}">${animal(a.k)}<span>${a.name}</span></button>`).join('')}</div>
-  <button class="btn startbtn" id="go">START</button><div class="khint"><kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> Agent wählen · <kbd class="wide">Enter</kbd> Start</div></div></div>
+  <button class="btn startbtn" id="go">START</button></div></div>
   <div class="sticker"><span class="sico">&lt;/&gt;</span><span><b>INFORMATIK</b><i>an der Erich-Kästner-Gesamtschule</i></span></div></div>`;
   const me=document.getElementById('me');
   const draw=()=>{const a=ANIMALS.find(x=>x.k===pet);me.innerHTML=`<div class="swap">${animal(pet,'klick happy')}</div><div class="petname">Agent ${a.name}</div>`};draw();
